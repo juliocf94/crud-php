@@ -1,0 +1,16 @@
+{
+  "name": "crud-php",
+  "version": "1.0.0",
+  "description": "Paquetes del frontend",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Julio Flores",
+  "license": "MIT",
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "datatables.net-dt": "^2.3.8",
+    "jquery": "^4.0.0"
+  }
+}
