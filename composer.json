@@ -1,0 +1,17 @@
+{
+    "name": "jc_as/crud-php",
+    "description": "Practica de js y php puro",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "JcAs\\CrudPhp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Julio Flores",
+            "email": "cesarff.julio@gmail.com"
+        }
+    ],
+    "require": {}
+}
